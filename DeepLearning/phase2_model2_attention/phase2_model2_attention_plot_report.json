@@ -1,0 +1,43 @@
+{
+  "timestamp_utc": "2026-07-22T01:56:49.090733+00:00",
+  "inputs": {
+    "summary_csv": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_summary.csv",
+    "report_json": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_report.json",
+    "noise_labels": [
+      "None",
+      "Medium",
+      "High"
+    ],
+    "cutoff_cycles": [
+      0.0,
+      16.0,
+      6.0
+    ]
+  },
+  "outputs": {
+    "accuracy_png": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_accuracy_plot.png",
+    "conceptual_effect_png": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_conceptual_effect_plot.png",
+    "summary_csv": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_plot_summary.csv",
+    "report_json": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_plot_report.json"
+  },
+  "results": {
+    "accuracy": {
+      "intrinsic|None": 0.8875,
+      "intrinsic|Medium": 0.5291666666666667,
+      "intrinsic|High": 0.32916666666666666,
+      "emotion_cue|None": 0.9666666666666667,
+      "emotion_cue|Medium": 0.5458333333333333,
+      "emotion_cue|High": 0.39166666666666666
+    },
+    "conceptual_effect": {
+      "None": 0.07916666666666672,
+      "Medium": 0.016666666666666607,
+      "High": 0.0625
+    },
+    "checks": {
+      "cue_main_effect_pass": true,
+      "noise_main_effect_pass": true,
+      "pattern_label": "v_shape"
+    }
+  }
+}

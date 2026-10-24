@@ -1,0 +1,58 @@
+{
+  "model_name": "model2_attention_denoising_plus_expectation_stabilization",
+  "script": "06b_phase2_model2_attention.py",
+  "seed": 123,
+  "n_trials": 240,
+  "device": "cuda",
+  "cutoff_cycles": [
+    0.0,
+    16.0,
+    6.0
+  ],
+  "noise_labels": [
+    "None",
+    "Medium",
+    "High"
+  ],
+  "embedding_noise_by_cutoff": {
+    "0.0": 0.07,
+    "16.0": 0.18,
+    "6.0": 0.28
+  },
+  "config": {
+    "cue_lambda_scale": 0.55,
+    "cue_competition_beta": 8.0,
+    "cue_trial_contrast_scale": 0.35,
+    "cue_source_noise_std": 0.0,
+    "cue_attention_scale": 0.45,
+    "cue_attention_beta": 7.0,
+    "cue_readout_scale": 0.35,
+    "trial_batch_size": 64,
+    "img_cache_max_items": 256,
+    "use_mixed_precision": true
+  },
+  "results": {
+    "accuracy": {
+      "intrinsic|None": 0.8875,
+      "emotion_cue|None": 0.9667,
+      "intrinsic|Medium": 0.5292,
+      "emotion_cue|Medium": 0.5458,
+      "intrinsic|High": 0.3292,
+      "emotion_cue|High": 0.3917
+    },
+    "conceptual_effect": {
+      "None": 0.0792,
+      "Medium": 0.0167,
+      "High": 0.0625
+    }
+  },
+  "checks": {
+    "cue_main_effect_pass": true,
+    "noise_main_effect_pass": true,
+    "pattern_label": "v_shape"
+  },
+  "outputs": {
+    "summary_csv": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_summary.csv",
+    "report_json": "D:/DeepLearning_NoiseEmotion/results/phase2_model2_attention/phase2_model2_attention_report.json"
+  }
+}
