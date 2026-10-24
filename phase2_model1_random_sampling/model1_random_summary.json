@@ -1,0 +1,49 @@
+{
+  "model_name": "model1_noise_compensation_only",
+  "script": "04_phase2_model1_random_sampling.py",
+  "seed": 123,
+  "n_samples": 100,
+  "n_trials": 240,
+  "device": "cuda",
+  "cutoff_cycles": [
+    0.0,
+    16.0,
+    6.0
+  ],
+  "noise_labels": [
+    "None",
+    "Medium",
+    "High"
+  ],
+  "use_mixed_precision": true,
+  "cuda_total_memory_bytes": 34190458880,
+  "available_physical_memory_bytes": null,
+  "trial_batch_size": 128,
+  "img_cache_max_items": 256,
+  "filters": {
+    "accuracy_min": 0.25,
+    "accuracy_max": 1.0
+  },
+  "counts": {
+    "accuracy_range_pass": 100,
+    "cue_main_effect_pass": 79,
+    "noise_main_effect_pass": 48,
+    "linear_increase": 49,
+    "v_shape": 23,
+    "other": 28
+  },
+  "mean_effects_all_samples": {
+    "None": 0.029541666666666685,
+    "Medium": 0.04737499999999999,
+    "High": 0.0715416666666667
+  },
+  "mean_effects_accuracy_range_pass": {
+    "None": 0.029541666666666685,
+    "Medium": 0.04737499999999999,
+    "High": 0.0715416666666667
+  },
+  "outputs": {
+    "csv": "D:/DeepLearning_NoiseEmotion/results/phase2_model1_random_sampling/model1_random_samples.csv",
+    "json": "D:/DeepLearning_NoiseEmotion/results/phase2_model1_random_sampling/model1_random_summary.json"
+  }
+}
